@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kousalya R J – Computer Science & Engineering Student at PES Institute of Technology and Management, Shivamogga. Portfolio showcasing AI, programming, projects and certifications." />
+  <meta name="keywords" content="Kousalya R J, CSE student portfolio, computer science engineering, artificial intelligence, PESITM Shivamogga, Karnataka" />
+  <meta name="author" content="Kousalya R J" />
+  <meta property="og:title" content="Kousalya R J | CSE Student Portfolio" />
+  <meta property="og:description" content="2nd-year CSE student passionate about AI, programming and software development." />
+  <meta property="og:type" content="website" />
+  <title>Kousalya R J | CSE Student Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="pre-box">
+      <div class="pre-logo">KR</div>
+      <div class="pre-bar"><div class="pre-fill"></div></div>
+      <span class="pre-label">Loading portfolio…</span>
+    </div>
+  </div>
+
+  <!-- ===== THEME TOGGLE ===== -->
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+    <i class="fas fa-moon" id="themeIcon"></i>
+  </button>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-mark">KR</span>
+        <span class="logo-name">Kousalya <span class="logo-rj">R J</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home"           class="nav-link active">Home</a></li>
+        <li><a href="#about"          class="nav-link">About</a></li>
+        <li><a href="#education"      class="nav-link">Education</a></li>
+        <li><a href="#skills"         class="nav-link">Skills</a></li>
+        <li><a href="#internship"     class="nav-link">Internship</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#projects"       class="nav-link">Projects</a></li>
+        <li><a href="#contact"        class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://drive.google.com/uc?export=download&id=1gud1RnFHSQnHPDlLdPvq3xedOP98w9sD"
+           download="Kousalya_RJ_Resume.pdf"
+           class="nav-resume-btn">
+          <i class="fas fa-download"></i> Resume
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <!-- Background decorations -->
+    <div class="hero-deco">
+      <div class="deco-blob blob-1"></div>
+      <div class="deco-blob blob-2"></div>
+      <div class="deco-grid"></div>
+      <div class="deco-particles" id="particles"></div>
+    </div>
+
+    <div class="hero-content">
+      <!-- Left column -->
+      <div class="hero-text">
+        <div class="hero-pill">
+          <span class="pill-dot"></span>
+          Available for Internships &amp; Opportunities
+        </div>
+
+        <p class="hero-hello">HELLO, I'M</p>
+
+        <h1 class="hero-name">
+          <span class="hn-first">Kousalya</span><br>
+          <span class="hn-last">R J</span>
+        </h1>
+
+        <div class="hero-role">
+          <span class="role-static">Computer Science &amp; </span>
+          <span class="role-typed" id="typedRole"></span><span class="type-cursor">|</span>
+        </div>
+
+        <p class="hero-desc">
+          Passionate about <mark>Technology</mark>, <mark>Artificial Intelligence</mark>,
+          <mark>Programming</mark> and <mark>Software Development</mark>.
+        </p>
+
+        <div class="hero-btns">
+          <a href="https://drive.google.com/uc?export=download&id=1gud1RnFHSQnHPDlLdPvq3xedOP98w9sD"
+             download="Kousalya_RJ_Resume.pdf"
+             class="btn btn-primary">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-glass">
+            <i class="fas fa-paper-plane"></i> Let's Connect
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="mailto:kousalyrjk@gmail.com"   class="hsoc" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="tel:8618402730"                 class="hsoc" title="Phone"><i class="fas fa-phone"></i></a>
+          <a href="#" target="_blank"              class="hsoc" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" target="_blank"              class="hsoc" title="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <!-- Right column — developer illustration -->
+      <div class="hero-visual">
+        <div class="hv-frame">
+          <!-- Animated rings -->
+          <div class="hv-ring r1"></div>
+          <div class="hv-ring r2"></div>
+          <div class="hv-ring r3"></div>
+
+          <!-- Centre avatar — profile photo -->
+          <div class="hv-core">
+            <img
+              src="WhatsApp Image 2026-12-01 at 2.37.17 PM.jpeg"
+              alt="Kousalya R J — profile photo"
+              class="hv-photo"
+              draggable="false"
+            />
+            <div class="hv-glow"></div>
+          </div>
+
+          <!-- Floating skill badges -->
+          <div class="hv-badge b-top"    data-label="AI / ML"><i class="fas fa-brain"></i></div>
+          <div class="hv-badge b-right"  data-label="Java"><i class="fab fa-java"></i></div>
+          <div class="hv-badge b-bottom" data-label="C Lang"><i class="fas fa-code"></i></div>
+          <div class="hv-badge b-left"   data-label="DSA"><i class="fas fa-diagram-project"></i></div>
+
+          <!-- Code snippets decoration -->
+          <div class="hv-code top-code">
+            <span class="cc-kw">class</span> <span class="cc-fn">Kousalya</span> {
+          </div>
+          <div class="hv-code bot-code">
+            &nbsp;&nbsp;<span class="cc-kw">passion</span> = <span class="cc-str">"coding"</span>;
+          </div>
+        </div>
+
+        <!-- Stats strip -->
+        <div class="hv-stats">
+          <div class="hv-stat">
+            <span class="hv-stat-num">2+</span>
+            <span class="hv-stat-lbl">Years Study</span>
+          </div>
+          <div class="hv-stat-divider"></div>
+          <div class="hv-stat">
+            <span class="hv-stat-num">7+</span>
+            <span class="hv-stat-lbl">Tech Skills</span>
+          </div>
+          <div class="hv-stat-divider"></div>
+          <div class="hv-stat">
+            <span class="hv-stat-num">2</span>
+            <span class="hv-stat-lbl">Certifications</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">
+      <span class="sc-mouse"><span class="sc-wheel"></span></span>
+      <span class="sc-label">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag"><i class="fas fa-user"></i> Get to know me</span>
+        <h2 class="sec-title">About <span class="grad-text">Me</span></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="about-layout">
+        <!-- Left card -->
+        <div class="about-card">
+          <div class="ac-avatar">
+          <div class="ac-av-inner">
+            <img
+              src="WhatsApp Image 2026-12-01 at 2.37.17 PM.jpeg"
+              alt="Kousalya R J"
+              class="ac-photo"
+              draggable="false"
+            />
+          </div>
+          <div class="ac-av-ring"></div>
+          <div class="ac-status"><span class="ac-dot"></span> Open to opportunities</div>
+        </div>
+          <div class="ac-details">
+            <div class="ac-row">
+              <i class="fas fa-graduation-cap"></i>
+              <div><span class="acr-label">Degree</span><span class="acr-val">B.E. — Computer Science</span></div>
+            </div>
+            <div class="ac-row">
+              <i class="fas fa-university"></i>
+              <div><span class="acr-label">College</span><span class="acr-val">PESITM, Shivamogga</span></div>
+            </div>
+            <div class="ac-row">
+              <i class="fas fa-layer-group"></i>
+              <div><span class="acr-label">Year</span><span class="acr-val">2nd Year (2023 – Present)</span></div>
+            </div>
+            <div class="ac-row">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><span class="acr-label">Location</span><span class="acr-val">Karnataka, India</span></div>
+            </div>
+            <div class="ac-row">
+              <i class="fas fa-envelope"></i>
+              <div><span class="acr-label">Email</span><span class="acr-val">kousalyrjk@gmail.com</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right content -->
+        <div class="about-body">
+          <h3 class="about-headline">A motivated CSE student building the future with code.</h3>
+          <p class="about-para">
+            I am a motivated Computer Science and Engineering student at PES Institute of Technology and
+            Management, Shivamogga. I am passionate about programming, artificial intelligence and software
+            development. I enjoy learning new technologies, improving my technical skills and exploring
+            innovative ideas through practical projects.
+          </p>
+          <p class="about-para">
+            My academic journey has given me a solid foundation in C, Java, Data Structures and
+            Object-Oriented Programming, while my curiosity keeps pushing me toward AI and modern software
+            development practices. I believe consistent effort and a willingness to learn are the most
+            important tools a developer can carry.
+          </p>
+
+          <!-- Strengths -->
+          <div class="strengths-grid">
+            <div class="str-card">
+              <div class="str-icon"><i class="fas fa-bolt"></i></div>
+              <span>Willingness to Learn</span>
+            </div>
+            <div class="str-card">
+              <div class="str-icon"><i class="fas fa-users"></i></div>
+              <span>Team Collaboration</span>
+            </div>
+            <div class="str-card">
+              <div class="str-icon"><i class="fas fa-comments"></i></div>
+              <span>Communication</span>
+            </div>
+            <div class="str-card">
+              <div class="str-icon"><i class="fas fa-clock"></i></div>
+              <span>Time Management</span>
+            </div>
+          </div>
+
+          <!-- Resume buttons -->
+          <div class="about-btns">
+            <a href="https://drive.google.com/uc?export=download&id=1gud1RnFHSQnHPDlLdPvq3xedOP98w9sD"
+               download="Kousalya_RJ_Resume.pdf"
+               class="btn btn-primary">
+              <i class="fas fa-download"></i> Download Resume
+            </a>
+            <a href="https://drive.google.com/file/d/1gud1RnFHSQnHPDlLdPvq3xedOP98w9sD/view?usp=sharing"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn-outline">
+              <i class="fas fa-eye"></i> View Resume
+            </a>
+            <a href="#contact" class="btn btn-soft">
+              <i class="fas fa-paper-plane"></i> Let's Connect
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section edu-section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag"><i class="fas fa-graduation-cap"></i> Academic path</span>
+        <h2 class="sec-title">My <span class="grad-text">Education</span></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="edu-timeline">
+        <div class="edu-item reveal">
+          <div class="edu-dot">
+            <i class="fas fa-graduation-cap"></i>
+            <div class="edu-pulse"></div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-card-top">
+              <div class="edu-badges">
+                <span class="badge badge-active"><span class="bdot"></span> Currently Studying</span>
+                <span class="badge badge-year">2023 – Present</span>
+              </div>
+            </div>
+            <h3 class="edu-degree">Bachelor of Engineering <span class="edu-abbr">(B.E.)</span></h3>
+            <h4 class="edu-stream">Computer Science and Engineering</h4>
+            <p class="edu-institute">
+              <i class="fas fa-university"></i>
+              PES Institute of Technology and Management, Shivamogga, Karnataka
+            </p>
+            <p class="edu-desc">
+              Pursuing a comprehensive undergraduate programme in Computer Science and Engineering with a
+              focus on programming fundamentals, data structures, algorithms, artificial intelligence and
+              software development principles.
+            </p>
+            <div class="edu-tags">
+              <span>C Programming</span><span>Java</span><span>Data Structures</span>
+              <span>OOP</span><span>Algorithms</span><span>AI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag"><i class="fas fa-code"></i> What I work with</span>
+        <h2 class="sec-title">Technical <span class="grad-text">Skills</span></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="sk-icon" style="--ic:#38bdf8"><i class="fas fa-c"></i></div>
+          <div class="sk-body">
+            <h3 class="sk-name">C Programming</h3>
+            <p class="sk-desc">Procedural programming, memory management, algorithms and system-level problem solving.</p>
+            <div class="sk-bar"><div class="sk-fill" data-w="80"></div></div>
+            <span class="sk-pct">80%</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sk-icon" style="--ic:#f89820"><i class="fab fa-java"></i></div>
+          <div class="sk-body">
+            <h3 class="sk-name">Java Programming</h3>
+            <p class="sk-desc">Core Java, OOP principles, classes, inheritance and exception handling.</p>
+            <div class="sk-bar"><div class="sk-fill" data-w="75"></div></div>
+            <span class="sk-pct">75%</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sk-icon" style="--ic:#0ea5e9"><i class="fas fa-diagram-project"></i></div>
+          <div class="sk-body">
+            <h3 class="sk-name">Data Structures</h3>
+            <p class="sk-desc">Arrays, linked lists, stacks, queues, trees and graph traversal techniques.</p>
+            <div class="sk-bar"><div class="sk-fill" data-w="70"></div></div>
+            <span class="sk-pct">70%</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sk-icon" style="--ic:#e879f9"><i class="fas fa-cubes"></i></div>
+          <div class="sk-body">
+            <h3 class="sk-name">Object-Oriented Programming</h3>
+            <p class="sk-desc">Encapsulation, abstraction, polymorphism and inheritance applied in Java.</p>
+            <div class="sk-bar"><div class="sk-fill" data-w="78"></div></div>
+            <span class="sk-pct">78%</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sk-icon" style="--ic:#34d399"><i class="fas fa-lightbulb"></i></div>
+          <div class="sk-body">
+            <h3 class="sk-name">Problem Solving</h3>
+            <p class="sk-desc">Logical thinking, algorithmic approaches and analytical reasoning for coding challenges.</p>
+            <div class="sk-bar"><div class="sk-fill" data-w="72"></div></div>
+            <span class="sk-pct">72%</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sk-icon" style="--ic:#a78bfa"><i class="fas fa-brain"></i></div>
+          <div class="sk-body">
+            <h3 class="sk-name">Artificial Intelligence</h3>
+            <p class="sk-desc">AI concepts, machine learning fundamentals and practical exposure through Simplilearn.</p>
+            <div class="sk-bar"><div class="sk-fill" data-w="65"></div></div>
+            <span class="sk-pct">65%</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sk-icon" style="--ic:#fb923c"><i class="fas fa-laptop-code"></i></div>
+          <div class="sk-body">
+            <h3 class="sk-name">Software Development</h3>
+            <p class="sk-desc">SDLC, project structure, version control and software development best practices.</p>
+            <div class="sk-bar"><div class="sk-fill" data-w="68"></div></div>
+            <span class="sk-pct">68%</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="sk-icon" style="--ic:#38bdf8"><i class="fas fa-desktop"></i></div>
+          <div class="sk-body">
+            <h3 class="sk-name">Basic Computer Skills</h3>
+            <p class="sk-desc">MS Office, internet tools, file management and general computing proficiency.</p>
+            <div class="sk-bar"><div class="sk-fill" data-w="85"></div></div>
+            <span class="sk-pct">85%</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTERNSHIP ===== -->
+  <section id="internship" class="section intern-section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag"><i class="fas fa-briefcase"></i> Work experience</span>
+        <h2 class="sec-title">My <span class="grad-text">Internship</span></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="intern-wrap">
+        <div class="intern-card reveal">
+          <div class="int-left">
+            <div class="int-logo"><i class="fas fa-building-columns"></i></div>
+            <div class="int-line"></div>
+          </div>
+          <div class="int-right">
+            <div class="int-top">
+              <div>
+                <h3 class="int-role">Intern / Trainee</h3>
+                <h4 class="int-company">Genze EducateWing</h4>
+              </div>
+              <span class="badge badge-done">Completed</span>
+            </div>
+            <p class="int-desc">
+              Completed an internship programme with Genze EducateWing, a learning and skill-development
+              platform. Gained hands-on experience in a structured training environment focused on building
+              practical technical and professional skills relevant to the industry.
+            </p>
+            <div class="int-chips">
+              <span><i class="fas fa-check-circle"></i> Skill Development</span>
+              <span><i class="fas fa-check-circle"></i> Practical Training</span>
+              <span><i class="fas fa-check-circle"></i> Professional Growth</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications" class="section cert-section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag"><i class="fas fa-award"></i> Credentials</span>
+        <h2 class="sec-title">My <span class="grad-text">Certifications</span></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="cert-grid">
+
+        <div class="cert-card reveal">
+          <div class="cert-img-slot">
+            <i class="fas fa-image cert-img-ph"></i>
+            <span class="cert-img-hint">Certificate image — add yours here</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-icon-wrap"><i class="fas fa-brain"></i></div>
+            <div class="cert-badge-wrap">AI</div>
+            <h3 class="cert-title">AI-Based Course Certificate</h3>
+            <p class="cert-issuer"><i class="fas fa-award"></i> Simplilearn</p>
+            <p class="cert-desc">Completed an AI course covering core concepts, practical applications and machine learning fundamentals.</p>
+            <span class="cert-verified"><i class="fas fa-check-circle"></i> Verified</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-img-slot">
+            <i class="fas fa-image cert-img-ph"></i>
+            <span class="cert-img-hint">Certificate image — add yours here</span>
+          </div>
+          <div class="cert-body">
+            <div class="cert-icon-wrap"><i class="fas fa-briefcase"></i></div>
+            <div class="cert-badge-wrap">Training</div>
+            <h3 class="cert-title">Internship / Training Certificate</h3>
+            <p class="cert-issuer"><i class="fas fa-award"></i> Genze EducateWing</p>
+            <p class="cert-desc">Received recognition for successfully completing the training programme at Genze EducateWing.</p>
+            <span class="cert-verified"><i class="fas fa-check-circle"></i> Verified</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section proj-section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag"><i class="fas fa-folder-open"></i> What I've built</span>
+        <h2 class="sec-title">My <span class="grad-text">Projects</span></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="proj-notice">
+        <i class="fas fa-info-circle"></i>
+        Projects coming soon — replace the placeholder text, tech tags and links in <code>index.html</code> with your real projects.
+      </div>
+
+      <div class="proj-grid">
+
+        <!-- CARD 1 -->
+        <div class="proj-card reveal">
+          <div class="proj-top">
+            <div class="proj-folder"><i class="fas fa-folder-open"></i></div>
+            <div class="proj-links">
+              <a href="#" class="plink" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" class="plink" title="Live Demo" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="proj-title">Project Title 1</h3>
+          <p class="proj-desc">Describe your project — what it does, the problem it solves and your contribution.</p>
+          <div class="proj-tags">
+            <span>Technology 1</span><span>Technology 2</span><span>Technology 3</span>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="proj-card reveal">
+          <div class="proj-top">
+            <div class="proj-folder"><i class="fas fa-folder-open"></i></div>
+            <div class="proj-links">
+              <a href="#" class="plink" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" class="plink" title="Live Demo" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="proj-title">Project Title 2</h3>
+          <p class="proj-desc">Describe your project — what it does, the problem it solves and your contribution.</p>
+          <div class="proj-tags">
+            <span>Technology 1</span><span>Technology 2</span><span>Technology 3</span>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="proj-card reveal">
+          <div class="proj-top">
+            <div class="proj-folder"><i class="fas fa-folder-open"></i></div>
+            <div class="proj-links">
+              <a href="#" class="plink" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="#" class="plink" title="Live Demo" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="proj-title">Project Title 3</h3>
+          <p class="proj-desc">Describe your project — what it does, the problem it solves and your contribution.</p>
+          <div class="proj-tags">
+            <span>Technology 1</span><span>Technology 2</span><span>Technology 3</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag"><i class="fas fa-paper-plane"></i> Get in touch</span>
+        <h2 class="sec-title">Contact <span class="grad-text">Me</span></h2>
+        <div class="sec-line"></div>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Info side -->
+        <div class="contact-info">
+          <h3 class="ci-title">Let's build something together.</h3>
+          <p class="ci-text">I'm open to internship opportunities, collaborative projects and anything that helps me grow as a developer. Feel free to reach out anytime.</p>
+
+          <div class="ci-cards">
+            <a href="mailto:kousalyrjk@gmail.com" class="ci-card">
+              <div class="cic-icon"><i class="fas fa-envelope"></i></div>
+              <div class="cic-body">
+                <span class="cic-lbl">Email</span>
+                <span class="cic-val">kousalyrjk@gmail.com</span>
+              </div>
+              <i class="fas fa-arrow-right cic-arrow"></i>
+            </a>
+            <a href="tel:8618402730" class="ci-card">
+              <div class="cic-icon"><i class="fas fa-phone"></i></div>
+              <div class="cic-body">
+                <span class="cic-lbl">Phone</span>
+                <span class="cic-val">+91 86184 02730</span>
+              </div>
+              <i class="fas fa-arrow-right cic-arrow"></i>
+            </a>
+            <a href="#" target="_blank" class="ci-card">
+              <div class="cic-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div class="cic-body">
+                <span class="cic-lbl">LinkedIn</span>
+                <span class="cic-val">Add your LinkedIn URL</span>
+              </div>
+              <i class="fas fa-arrow-right cic-arrow"></i>
+            </a>
+            <a href="#" target="_blank" class="ci-card">
+              <div class="cic-icon"><i class="fab fa-github"></i></div>
+              <div class="cic-body">
+                <span class="cic-lbl">GitHub</span>
+                <span class="cic-val">Add your GitHub URL</span>
+              </div>
+              <i class="fas fa-arrow-right cic-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Form side -->
+        <div class="contact-form-box">
+          <div class="cfb-header">
+            <i class="fas fa-comment-dots"></i>
+            <span>Send me a message</span>
+          </div>
+          <form id="contactForm" class="cform" novalidate>
+            <div class="cform-row">
+              <div class="cform-group">
+                <label for="fname">Full Name</label>
+                <div class="cform-field">
+                  <i class="fas fa-user"></i>
+                  <input type="text" id="fname" name="name" placeholder="Your full name" required />
+                </div>
+                <span class="cform-err" id="nameErr"></span>
+              </div>
+              <div class="cform-group">
+                <label for="femail">Email Address</label>
+                <div class="cform-field">
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" id="femail" name="email" placeholder="your@email.com" required />
+                </div>
+                <span class="cform-err" id="emailErr"></span>
+              </div>
+            </div>
+            <div class="cform-group">
+              <label for="fsubject">Subject</label>
+              <div class="cform-field">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="fsubject" name="subject" placeholder="What is this about?" required />
+              </div>
+              <span class="cform-err" id="subjectErr"></span>
+            </div>
+            <div class="cform-group">
+              <label for="fmessage">Message</label>
+              <div class="cform-field cform-textarea">
+                <i class="fas fa-comment"></i>
+                <textarea id="fmessage" name="message" rows="5" placeholder="Write your message…" required></textarea>
+              </div>
+              <span class="cform-err" id="messageErr"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div class="cform-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message received! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top-wave">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="currentColor"/></svg>
+    </div>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-mark">KR</span>
+            <span>Kousalya R J</span>
+          </a>
+          <p class="footer-tagline">Computer Science &amp; Engineering Student<br>PESITM, Shivamogga, Karnataka</p>
+          <div class="footer-soc">
+            <a href="mailto:kousalyrjk@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:8618402730" title="Phone"><i class="fas fa-phone"></i></a>
+            <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#internship">Internship</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-resume">
+          <h4>Resume</h4>
+          <p>Download or view my resume to know more about my skills and experience.</p>
+          <a href="https://drive.google.com/uc?export=download&id=1gud1RnFHSQnHPDlLdPvq3xedOP98w9sD"
+             download="Kousalya_RJ_Resume.pdf"
+             class="btn btn-primary footer-dl-btn">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="https://drive.google.com/file/d/1gud1RnFHSQnHPDlLdPvq3xedOP98w9sD/view?usp=sharing"
+             target="_blank" rel="noopener noreferrer"
+             class="btn btn-outline footer-view-btn">
+            <i class="fas fa-eye"></i> View Resume
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Kousalya R J. All rights reserved.</p>
+        <p>Built with <i class="fas fa-heart"></i> and lots of code.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="btt" class="btt" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
